@@ -1,14 +1,21 @@
-# CertVault
+# CertVault ⚡
 
-A personal, comic-book-inspired certificate portfolio built to showcase my certifications, achievements, training, and professional learning journey.
+🔗 **Live Website:** https://certarchive.vercel.app
 
-### What is CertVault?
-- A centralized gallery of my certificates and achievements.
-- Certificates organized into categories for easy browsing.
-- Interactive PDF viewing with a comic-inspired interface.
-- Public viewing access for everyone.
+A personal, comic-book-inspired digital vault for showcasing my certificates, achievements, and professional learning journey.
 
-### Access
-CertVault is a personal portfolio. Only the owner has administrative access to add, edit, or delete certificates and manage the gallery. Visitors can browse and view certificates but cannot manage the collection.
+CertVault provides a visually engaging public gallery where visitors can explore and view my certificates.
 
-**Built with:** React, TypeScript, Vite, Supabase, PDF.js and Vercel.
+### Features
+- Comic-book-inspired design and animations.
+- Organized certificate gallery with categories.
+- Full certificate viewing experience.
+- Private admin studio for managing certificates.
+- Supabase-powered authentication and storage.
+
+### Tech Stack
+React · TypeScript · Vite · Supabase · PDF.js · Vercel
+
+---
+
+**CertVault — My achievements, collected in one place.**
